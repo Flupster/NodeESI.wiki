@@ -1,7 +1,10 @@
 To make authorized requests to ESI you need to attach a token to the request
 
 ```JS
-const token = //token from db
+const Esi = require('node-esi');
+const Token = require("./location_to_token");
+
+const token = Token.someWayToFindAToken();
 Esi('characters/123/assets', { token });
 ```
 
