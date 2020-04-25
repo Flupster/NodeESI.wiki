@@ -8,7 +8,7 @@ const token = Token.someWayToFindAToken();
 Esi('characters/123/assets', { token });
 ```
 
-The token should be class with some specific properties and functions
+The Token class should have some specific properties and functions
 
 ```JS
 class Token {
